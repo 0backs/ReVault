@@ -1,0 +1,10 @@
+name: ReVault
+version: '${version}'
+
+main: com.pursar.reVault.ReVault
+api-version: '1.21'
+load: POSTWORLD
+
+authors: [ Pursar ]
+
+depend: [ Vault ]
